@@ -15,7 +15,7 @@ Developed for **Smart India Hackathon 2025**, the system fuses **AI-powered robo
 
 ## 🎥 Quick Demo / Overview Video    
 
-[![PRAHARI Demo](https://img.youtube.com/vi/mN3kXhBsl9o/0.jpg)](https://www.youtube.com/watch?v=mN3kXhBsl9o)
+[![PRAHARI Demo](https://img.youtube.com/vi/YJUkMq-Ouk0/0.jpg)](https://www.youtube.com/watch?v=YJUkMq-Ouk0)
 
 ---
 
